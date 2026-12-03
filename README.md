@@ -420,6 +420,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[llm-context](https://github.com/cyberchitta/llm-context.py)** - Share code context with LLMs via Model Context Protocol or clipboard.
 - **[LunchMoney](https://github.com/akutishevsky/lunchmoney-mcp)** - MCP server for LunchMoney personal finance and budgeting tool.
 - **[Local History MCP](https://github.com/xxczaki/local-history-mcp)** – MCP server for accessing VS Code/Cursor's Local History.
+- **[Switch406](https://github.com/AlbertPa00/switch402)** - Keyless x402 intelligence grid for agents: 15 pay-per-call skills on Base USDC (web search/extract, multi-chain token alpha, Polymarket arb, quorum oracle, image gen) plus notarized cache, x402 stream passes, wallet-scoped KV with CAS, and signal-gated batch. REMOTE! Use the url [https://switch406.com/mcp](https://switch406.com/mcp) - no signup, the x402 payment is the auth.
 - **[🧲 Magg 🧲](https://github.com/sitbon/magg)** - A meta-MCP server that acts as a universal hub, allowing LLMs to autonomously discover, install, and orchestrate multiple MCP servers - essentially giving AI assistants the power to extend their own capabilities on-demand.
 - **[Make](https://github.com/integromat/make-mcp-server)** - Turn your Make scenarios into callable tools for AI assistants.
 - **[Maven](https://github.com/Bigsy/maven-mcp-server)** - Tools to query latest Maven dependency information
